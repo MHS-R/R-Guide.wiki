@@ -2,7 +2,7 @@ This page details the R packages and functions that are primarily used at MHS.
 
 ## Fundamentals
 
-* __lobstR__: Better 'str()'.
+* __lobstr__: Better 'str()'. [GITHUB](https://github.com/hadley/lobstr)
 
 ## Data Import
 
