@@ -1,0 +1,1 @@
+This page details settings and conventions to use when working with RStudio at MHS.
