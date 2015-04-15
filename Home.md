@@ -2,6 +2,6 @@ The goal of this repository is to provide a resource for MHS for utilizing R in 
 
 ## Primary contributors:
 
-* Matthew Sigal
-* Vivian Chan
+* [Matthew Sigal](https://github.com/mattsigal)
+* [Vivian Chan](https://github.com/vwsc)
 * Manolo Romero Escobar
