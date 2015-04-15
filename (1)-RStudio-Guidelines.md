@@ -11,11 +11,11 @@ and
 
 > QUOTE
 
-Both of these defaults are OK.
+Both of these defaults are OK, and mean...
 
 ## RStudio Configuration
 
-Once RStudio is installed, navigate to _Options_ and note the following recommendations:
+Once RStudio is installed, navigate to _Tools_ -> _Options_ and note the following recommendations:
 
 __Encoding__: Change the default encoding to UTF-8.  If a project requires a different encoding due to the use of special characters, document this explicitly at the top of your script.
 __Spacing__: Set tab spacing to 2 characters.
