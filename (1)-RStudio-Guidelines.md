@@ -1,9 +1,10 @@
-This page details settings and conventions to use when working with RStudio at MHS.  As work is conducted across platforms, it is useful for instances of RStudio be as similar as possible across computers.
+This page details settings and conventions to use when working with [RStudio](http://www.rstudio.com/) at MHS.  As work is conducted across platforms, it is useful for instances of RStudio be as similar as possible across computers.
 
 ## Installation Options and Notes
 
 * Installing RStudio does require administrator rights.
 * There are no configuration options to set during the installation.
+* Optional: Instead of the latest stable version, try the latest [Preview Release](http://www.rstudio.com/products/rstudio/download/preview/) build, which generally has additional (and quite useful) features.
 
 ## RStudio Configuration
 
