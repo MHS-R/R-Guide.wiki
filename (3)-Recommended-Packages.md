@@ -2,8 +2,8 @@ This page details the R packages and functions that are primarily used at MHS.
 
 ## Fundamentals
 
-* __lobstr__: Better 'str()'. [(link)](https://github.com/hadley/lobstr)
-* __devtools__: Necessary for package creation, and installing packages from GitHub. [(link)](https://github.com/hadley/devtools)
+* [__lobstr__](https://github.com/hadley/lobstr): Better 'str()'.
+* [__devtools__](https://github.com/hadley/devtools): Necessary for package creation, and installing packages from GitHub.
 
 ## Data Import
 
