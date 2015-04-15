@@ -42,7 +42,7 @@ __Panel Layout Tab__. Allows you to configure RStudio's pane layout. I prefer `C
 
 __Packages Tab__. Default options for installing and managing R packages.
 
-* Set `CRAN mirror` to `Canada (ON) - University of Toronto`
+* Set `CRAN mirror` to __`Canada (ON) - University of Toronto`__
 * The remaining options pertain to package development, and their defaults are fine.
 
 __Sweave Tab__. Options pertaining to how RStudio will compile reports generated via Markdown files.
@@ -53,9 +53,9 @@ __Sweave Tab__. Options pertaining to how RStudio will compile reports generated
 
 __Spelling Tab__. Options for the built-in spell-checker.
 
-* Set `Main dictionary language` to __English (United States).
+* Set `Main dictionary language` to __English (United States__).
 
-__Git/SVN Tab__. This tab enables version control functionality via Git or SVN. This is not yet supported at MHS so you can uncheck `Enable version control interface for RStudio projects`.
+__Git/SVN Tab__. This tab enables version control functionality via Git or SVN. This is not yet supported at MHS so you can __uncheck__ `Enable version control interface for RStudio projects`.
 
 __Publishing Tab__. This is for publishing reports to www.shinyapps.io, and not necessary for our work at MHS.
 
