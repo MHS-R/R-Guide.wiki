@@ -43,7 +43,7 @@ __Panel Layout Tab__. Allows you to configure RStudio's pane layout. I prefer `C
 __Packages Tab__. Default options for installing and managing R packages.
 
 * Set `CRAN mirror` to `Canada (ON) - University of Toronto`
-* The remaining options pertain to package development, and their default behaviour is fine.
+* The remaining options pertain to package development, and their defaults are fine.
 
 __Sweave Tab__. Options pertaining to how RStudio will compile reports generated via Markdown files.
 
