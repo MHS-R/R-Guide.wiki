@@ -15,7 +15,7 @@ Both of these defaults are OK, and mean...
 
 ## RStudio Configuration
 
-Once RStudio is installed, navigate to _Tools_ -> _Global Options_. In this pane, there are many configuration options for setting up RStudio. We note the following recommendations:
+Once RStudio is installed, navigate to _Tools_ then _Global Options_. In this pane, there are many configuration options for setting up RStudio. We note the following recommendations:
 
 __General Tab__. This pane pertains to general settings for running RStudio.  The following options are recommended:
 
@@ -28,9 +28,22 @@ __General Tab__. This pane pertains to general settings for running RStudio.  Th
 * If you leave `Always save history` checked, RStudio will create a hidden file in your working directory of your command history and load it when it launches. This is OK.
 * __IMPORTANT__ Set `Default text encoding` to __`UTF-8`__.  UTF-8 is the standard for cross-compatible text encoding [see the World Wide Web Consortium's information page](http://www.w3.org/International/questions/qa-what-is-encoding.en#how).
 
-__Code Tab__.
+__Code Tab__. This tab pertains to coding in RStudio, with sub-panels for _Editing_, _Display_, _Completion_, and _Diagnostics_.
 
-__Appearance Tab__.
+* __Editing Panel__
+  * Make sure `Insert spaces for tab` is __checked__ and `Tab width` is set at __2__
+  * Make sure `Ensure that source files end with newline` is __checked__
+  * Many options here are up to your personal preference (e.g., requesting RStudio to insert matching parentheses and quotation characters, or to auto-indent code after pasting it in). If these convenience features annoy you, turn them off.
+* __Display Panel__
+  * __Check__ `Show line numbers` (this is very useful for debugging!)
+  * __Check__ `Show margin` and set the margin width to 100 characters. If code extends past this margin, you should put it on a new line.
+* __Completion Panel__
+  * These options configure RStudio's code autocomplete functionality (try typing the name of a function and then hit `tab` on your keyboard!)
+  * For now, the defaults are good
+* __Diagnostics Panel__
+  * This feature adds "flags" that may indicate mechanical issues with your code.  It is a new feature; feel free to enable/disable them as desired.
+__Appearance Tab__. Generic appearance options; use to change the default zoom level, editor font, font size, and editor theme.
+  * I generally prefer dark themes (such as `Cobalt`), but there are many to choose from!
 
 __Panel Layout Tab__.
 
