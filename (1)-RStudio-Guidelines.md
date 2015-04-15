@@ -27,6 +27,7 @@ __General Tab__. This pane pertains to general settings for running RStudio.  Th
 * Set `Save workspace to .RData on exit` to __Never__.
 * If you leave `Always save history` checked, RStudio will create a hidden file in your working directory of your command history and load it when it launches. This is OK.
 * __IMPORTANT__ Set `Default text encoding` to __`UTF-8`__.  UTF-8 is the standard for cross-compatible text encoding [see the World Wide Web Consortium's information page](http://www.w3.org/International/questions/qa-what-is-encoding.en#how).
+  * NOTE: If your project requires a different encoding due to the use of special characters, document this explicitly at the top of your script.
 
 __Code Tab__. This tab pertains to coding in RStudio, with sub-panels for _Editing_, _Display_, _Completion_, and _Diagnostics_.
 
@@ -43,24 +44,33 @@ __Code Tab__. This tab pertains to coding in RStudio, with sub-panels for _Editi
 * __Diagnostics Panel__
   * This feature adds "flags" that may indicate mechanical issues with your code.  It is a new feature; feel free to enable/disable them as desired.
 __Appearance Tab__. Generic appearance options; use to change the default zoom level, editor font, font size, and editor theme.
-  * I generally prefer dark themes (such as `Cobalt`), but there are many to choose from!
+  * I prefer dark themes (such as `Cobalt`), but there are many to choose from!
 
-__Panel Layout Tab__.
+__Panel Layout Tab__. Allows you to configure RStudio's pane layout. I prefer `Console` on the upper left and `Source` on the lower left.
 
-__Packages Tab__.
+__Packages Tab__. Default options for installing and managing R packages.
 
-__Sweave Tab__.
+* Set `CRAN mirror` to `Canada (ON) - University of Toronto`
+* The remaining options pertain to package development, and their default behaviour is fine.
 
-__Spelling Tab__.
+__Sweave Tab__. Options pertaining to how RStudio will compile reports generated via Markdown files.
 
-__Git/SVN Tab__.
+* Set `Weave Rnw files using` to __knitr__.
+* Set `Typeset LaTeX into PDF using:` to __pdfLaTeX__.
+* I have `Clean auxiliary output after compile`, `Enable shell escape commands`, and `Insert numbered sections and subsections` __unchecked__.
 
-__Publishing Tab__.
+__Spelling Tab__. Options for the built-in spell-checker.
 
-__Encoding__: Change the default encoding to UTF-8.  If a project requires a different encoding due to the use of special characters, document this explicitly at the top of your script.
+* Set `Main dictionary language` to __English (United States).
+
+__Git/SVN Tab__. This tab enables version control functionality via Git or SVN. This is not yet supported at MHS so you can uncheck `Enable version control interface for RStudio projects`.
+
+__Publishing Tab__. This is for publishing reports to www.shinyapps.io, and not necessary for our work at MHS.
+
+__Encoding__: Change the default encoding to UTF-8.  
 __Spacing__: Set tab spacing to 2 characters.
 __Output__: Set to 'knitr', not 'sweave'.
 
 ## Other Recommendations
 
-If you want to have the option to export to PDF, you will need to install LaTeX (insert link).  This does require administrator rights.
+If you want to have the option to export to PDF, you will need to install LaTeX ([MiKTeX](http://miktex.org/download), on Windows).  This does require administrator rights.
