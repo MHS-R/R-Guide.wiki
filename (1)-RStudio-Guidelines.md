@@ -3,15 +3,7 @@ This page details settings and conventions to use when working with RStudio at M
 ## Installation Options and Notes
 
 * Installing RStudio does require administrator rights.
-* During the installation, you will be asked:
-
-> QUOTE
-
-and
-
-> QUOTE
-
-Both of these defaults are OK, and mean...
+* There are no configuration options to set during the installation.
 
 ## RStudio Configuration
 
@@ -66,10 +58,6 @@ __Spelling Tab__. Options for the built-in spell-checker.
 __Git/SVN Tab__. This tab enables version control functionality via Git or SVN. This is not yet supported at MHS so you can uncheck `Enable version control interface for RStudio projects`.
 
 __Publishing Tab__. This is for publishing reports to www.shinyapps.io, and not necessary for our work at MHS.
-
-__Encoding__: Change the default encoding to UTF-8.  
-__Spacing__: Set tab spacing to 2 characters.
-__Output__: Set to 'knitr', not 'sweave'.
 
 ## Other Recommendations
 
