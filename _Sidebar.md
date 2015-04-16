@@ -4,7 +4,7 @@
   * [Installation](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#installation-options-and-notes)
   * [Configuration](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#rstudio-configuration)
 * [R Style Guide](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide)
-  * [Set Up](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#set-up)
+  * [Set-Up](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#set-up)
   * [File Structure](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#file-structure)
   * [Naming Conventions](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#naming-conventions)
   * [Stylistic Conventions](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#stylistic-conventions)
