@@ -6,6 +6,7 @@ Consistent style across projects allows for code to be more easily read, shared,
 
 The following options were described in the [RStudio Guidelines](https://github.com/MHS-R/R-Guide/wiki/(1)-RStudio-Guidelines), and included here as reminders:
 
+* __Character Encoding__: Ensure that the default encoding for RStudio is set to UTF-8.
 * __Line Length__: Maximum line length should be set at 100 characters.
 * __Tab Width__: Tabs should be converted to spaces and tab width set at 2. 
 
