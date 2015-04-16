@@ -1,5 +1,7 @@
 # Contents
 
+* [Installing R](https://github.com/MHS-R/R-Guide/wiki/Installing-R)
+  * [Updating R](https://github.com/MHS-R/R-Guide/wiki/Installing-R#updating-r)
 * [RStudio Guidelines](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines)
   * [Installation](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#installation-options-and-notes)
   * [Configuration](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#rstudio-configuration)
