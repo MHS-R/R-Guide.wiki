@@ -55,7 +55,7 @@ RSI Invariance Report (April,2015).by Matt.Rmd
 
 ## Naming Conventions
 
-* __Variable Names__: When naming objects (such as dataframes, or columns within a dataframe), use lowercase letters and separate words with a period. This allows to visually discriminate
+* __Variable Names__: When naming objects (such as dataframes, or columns within a dataframe), use lowercase letters, and separate words with an underscore (_).
   * Names should be meaningful, but concise.
 
 * __Function Names__: Functions are named in "verb style", written in [camelCase](http://en.wikipedia.org/wiki/CamelCase), beginning with a lowercase letter. 
