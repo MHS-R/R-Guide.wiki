@@ -106,6 +106,7 @@ RSI Invariance Report (April,2015).by Matt.Rmd
    # Bad:
    a = 3
    ```
+
 * __Spacing__:
   * Place one space on each side of most binary operators (`=`, `==`, `+`, `-`, etc).
   * This also applies when passing named arguments to functions, e.g., `f(foo = 5)`.
