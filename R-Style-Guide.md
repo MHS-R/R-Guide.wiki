@@ -155,7 +155,7 @@ RSI Invariance Report (April,2015).by Matt.Rmd
    * __Structure__: Use whitespace for structure. Do not put arbitrary empty lines in your code, but instead use them sparsely to structure your code into "blocks of actions" that make sense. Usually, you want to put at least a short comment line before such a block that explains its contents.
 
 * __Indexing Blocks__: Indexing blocks is helpful for navigating in a long script. The navigation panel for blocks is at the bottom left corner of the R script pane. 
-  * When writing a R markdown code, you can index a block by including the name of the header/block after 'r ' within the curly braces.
+  * When writing a RMarkdown code, you can index a block by including the name of the header/block after 'r ' within the curly braces.
   * When writing a R script, you can index a block by using a single '#', following by the name of your header/block, followed by four '=' (i.e., '====').
 
 * __Comments__: Utilize RMarkdown to describe your code, utilizing the formatting options available to you. If comments are necessary within an `R` chunk, begin a new line, use a single `#` (not two `##`), then one space, on the same level of indentation as the code you comment, to start a comment line.
