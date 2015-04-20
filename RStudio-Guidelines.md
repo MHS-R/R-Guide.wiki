@@ -22,7 +22,7 @@ __General Tab__. This pane pertains to general settings for running RStudio.  Th
 * __IMPORTANT__ Set `Default text encoding` to __`UTF-8`__.  UTF-8 is the standard for cross-compatible text encoding [see the World Wide Web Consortium's information page](http://www.w3.org/International/questions/qa-what-is-encoding.en#how).
   * NOTE: If your project requires a different encoding due to the use of special characters, document this explicitly at the top of your script.
 
-__Code Tab__. This tab pertains to coding in RStudio, with sub-panels for _Editing_, _Display_, _Completion_, and _Diagnostics_.
+__Code Editing Tab__. This tab pertains to coding in RStudio, with sub-panels for _Editing_, _Display_, _Completion_, and _Diagnostics_.
 
 * __Editing Panel__
   * Make sure `Insert spaces for tab` is __checked__ and `Tab width` is set at __2__
@@ -36,10 +36,11 @@ __Code Tab__. This tab pertains to coding in RStudio, with sub-panels for _Editi
   * For now, the defaults are good
 * __Diagnostics Panel__
   * This feature adds "flags" that may indicate mechanical issues with your code.  It is a new feature; feel free to enable/disable them as desired.
+
 __Appearance Tab__. Generic appearance options; use to change the default zoom level, editor font, font size, and editor theme.
   * I prefer dark themes (such as `Cobalt`), but there are many to choose from!
 
-__Panel Layout Tab__. Allows you to configure RStudio's pane layout. I prefer `Console` on the upper left and `Source` on the lower left.
+__Pane Layout Tab__. Allows you to configure RStudio's pane layout. I prefer `Console` on the upper left and `Source` on the lower left.
 
 __Packages Tab__. Default options for installing and managing R packages.
 
