@@ -4,6 +4,7 @@ This page details the R packages and functions that are primarily used at MHS.
 
 * [__lobstr__](https://github.com/hadley/lobstr): Better 'str()'.
 * [__devtools__](https://github.com/hadley/devtools): Necessary for package creation, and installing packages from GitHub.
+* __magrittr__: To improve code readability, think about incorporating pipes (`%>%`).
 
 ## Data Import
 
@@ -14,17 +15,23 @@ This page details the R packages and functions that are primarily used at MHS.
 
 ## Data Manipulation
 
-* __dplyr__: Various data manipulation tasks.
+* __dplyr__: Various data manipulation tasks ("split-apply-combine" approach).
 * __reshape2__: Useful data conversions from long to wide format.
 * __stringr__: Text manipulation convenience functions.
 * __lubridate__: Date manipulation convenience functions.
+
+## Basic Analyses
+
+* __stats__: Built-in package with many useful functions.
+* __polycor__: Polychoric correlations
 
 ## Data Visualization
 
 * __ggplot2__: Core data visualization package.
 * __ggally__: Additional features for ggplot2, including multivariate matrices.
-* __lattice__: Useful for faceted plots.
+* __lattice__: Useful for faceted (conditional) plots.
 * __ggvis__: Interactive graphics.
+* __vcd__: Functions for visualizing categorical data.
 
 ## Latent Variable Models
 
@@ -35,8 +42,13 @@ This page details the R packages and functions that are primarily used at MHS.
 
 ### Factor Analysis and Structural Equation Modeling
 
-* __lavaan__: LAtent VAriable ANalysis, core functions: lavaan(), cfa().
+* __psych__: Functions `fa()` and `fa.poly()` for exploratory factor analysis.
+* __lavaan__: LAtent VAriable ANalysis, core functions: `lavaan()`, `cfa()`.
+* __lavaan.survey__: Extension of lavaan for complex sampling designs.
 * __sem__: Alternative to lavaan. Faster but slightly more complicated.
+* __faoutliers__: Functions for finding case diagnostics.
+* __nFactors__: Functions for determining number of factors from an EFA.
+* __semPlot__: Visualize various latent variable models.
 
 ## Presentation
 
