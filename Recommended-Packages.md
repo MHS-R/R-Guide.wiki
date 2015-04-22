@@ -4,53 +4,53 @@ This page details the R packages and functions that are primarily used at MHS.
 
 * [__lobstr__](https://github.com/hadley/lobstr): Better 'str()'.
 * [__devtools__](https://github.com/hadley/devtools): Necessary for package creation, and installing packages from GitHub.
-* __magrittr__: To improve code readability, think about incorporating pipes (`%>%`).
+* [__magrittr__](http://cran.r-project.org/web/packages/magrittr/vignettes/magrittr.html): To improve code readability, think about incorporating pipes (`%>%`).
 
 ## Data Import
 
-* __readr__: Read/write text data (*.csv, *.tsv, et cetera).
-* __haven__: Read/write SPSS, STATA, and Excel files.
-* __xlsx__: Old approach for reading/writing Excel files.
-* __foreign__: Old approach for reading SPSS files.
+* [__readr__](https://github.com/hadley/readr#readr): Read/write text data (*.csv, *.tsv, et cetera).
+* [__haven__](https://github.com/hadley/haven#haven): Read/write SPSS, STATA, and Excel files.
+* [__xlsx__](http://cran.r-project.org/web/packages/xlsx/index.html): Old approach for reading/writing Excel files.
+* [__foreign__](http://cran.r-project.org/web/packages/foreign/foreign.pdf): Old approach for reading SPSS files.
 
 ## Data Manipulation
 
-* __dplyr__: Various data manipulation tasks ("split-apply-combine" approach).
-* __reshape2__: Useful data conversions from long to wide format.
-* __stringr__: Text manipulation convenience functions.
-* __lubridate__: Date manipulation convenience functions.
+* [__dplyr__](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html): Various data manipulation tasks ("split-apply-combine" approach).
+* [__reshape2__](http://seananderson.ca/2013/10/19/reshape.html): Useful data conversions from long to wide format.
+* [__stringr__](https://github.com/hadley/stringr#stringr): Text manipulation convenience functions.
+* [__lubridate__](https://github.com/hadley/lubridate#lubridate): Date manipulation convenience functions.
 
 ## Basic Analyses
 
-* __stats__: Built-in package with many useful functions.
-* __polycor__: Polychoric correlations
+* [__stats__](https://stat.ethz.ch/R-manual/R-patched/library/stats/html/00Index.html): Built-in package with many useful functions.
+* [__polycor__](http://cran.r-project.org/web/packages/polycor/polycor.pdf): Polychoric correlations
 
 ## Data Visualization
 
-* __ggplot2__: Core data visualization package.
-* __ggally__: Additional features for ggplot2, including multivariate matrices.
-* __lattice__: Useful for faceted (conditional) plots.
-* __ggvis__: Interactive graphics.
-* __vcd__: Functions for visualizing categorical data.
+* [__ggplot2__](http://docs.ggplot2.org/current/): Core data visualization package.
+* [__ggally__](http://cran.r-project.org/web/packages/GGally/GGally.pdf): Additional features for ggplot2, including multivariate matrices.
+* [__lattice__](http://lattice.r-forge.r-project.org/Vignettes/src/lattice-intro/lattice-intro.pdf): Useful for faceted (conditional) plots.
+* [__ggvis__](http://ggvis.rstudio.com/0.1/ggvis-basics.html): Interactive graphics.
+* [__vcd__](http://cran.us.r-project.org/web/packages/vcdExtra/vignettes/vcd-tutorial.pdf): Functions for visualizing categorical data.
 
 ## Latent Variable Models
 
 ### Item Response Theory
 
-* __mirt__: Multidimensional Item Response Theory.
-* __mirtCAT__: Interface for setting up adaptive testing built on mirt framework.
+* [__mirt__](https://github.com/philchalmers/mirt/wiki): Multidimensional Item Response Theory.
+* [__mirtCAT__](https://github.com/philchalmers/mirtCAT/wiki): Interface for setting up adaptive testing built on mirt framework.
 
 ### Factor Analysis and Structural Equation Modeling
 
-* __psych__: Functions `fa()` and `fa.poly()` for exploratory factor analysis.
-* __lavaan__: LAtent VAriable ANalysis, core functions: `lavaan()`, `cfa()`.
-* __lavaan.survey__: Extension of lavaan for complex sampling designs.
-* __sem__: Alternative to lavaan. Faster but slightly more complicated.
-* __faoutliers__: Functions for finding case diagnostics.
-* __nFactors__: Functions for determining number of factors from an EFA.
-* __semPlot__: Visualize various latent variable models.
+* [__psych__](http://cran.r-project.org/web/packages/psych/vignettes/overview.pdf): Functions `fa()` and `fa.poly()` for exploratory factor analysis.
+* [__lavaan__](http://lavaan.ugent.be/tutorial/index.html): LAtent VAriable ANalysis, core functions: `lavaan()`, `cfa()`.
+* [__lavaan.survey__](http://cran.r-project.org/web/packages/lavaan.survey/index.html): Extension of lavaan for complex sampling designs.
+* [__sem__](http://cran.r-project.org/web/packages/sem/sem.pdf): Alternative to lavaan. Faster but slightly more complicated.
+* [__faoutliers__](https://github.com/philchalmers/faoutlier#faoutlier): Functions for finding case diagnostics.
+* [__nFactors__](http://cran.r-project.org/web/packages/nFactors/index.html): Functions for determining number of factors from an EFA.
+* [__semPlot__](http://sachaepskamp.com/semPlot/examples): Visualize various latent variable models.
 
 ## Presentation
 
-* __pander__: Useful functions for converting various objects to Markdown.
-* __broom__: Tidy data analysis output into data frame object.
+* [__pander__](http://rapporter.github.io/pander/): Useful functions for converting various objects to Markdown.
+* [__broom__](http://cran.r-project.org/web/packages/broom/vignettes/broom.html): Tidy data analysis output into data frame object.
