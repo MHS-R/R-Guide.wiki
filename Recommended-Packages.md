@@ -17,6 +17,7 @@ This page details the R packages and functions that are primarily used at MHS. N
 ## Data Creation
 
 * [__wakefield__](https://github.com/trinker/wakefield): Simulate data with appropriate factor types.
+* [__datasynthR__](https://github.com/jknowles/datasynthR): Simulate data from various distributions based upon supplied correlation matrix.
 
 ## Data Manipulation
 
