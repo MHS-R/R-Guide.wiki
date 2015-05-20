@@ -38,6 +38,7 @@ This page details the R packages and functions that are primarily used at MHS. N
 * [__lattice__](http://lattice.r-forge.r-project.org/Vignettes/src/lattice-intro/lattice-intro.pdf): Useful for faceted (conditional) plots.
 * [__ggvis__](http://ggvis.rstudio.com/0.1/ggvis-basics.html): Interactive graphics.
 * [__vcd__](http://cran.us.r-project.org/web/packages/vcdExtra/vignettes/vcd-tutorial.pdf): Functions for visualizing categorical data.
+* [__circleplot__](http://martinwestgate.com/code/circleplot/): Functions for visualizing distance matrices.
 
 ## Latent Variable Models
 
