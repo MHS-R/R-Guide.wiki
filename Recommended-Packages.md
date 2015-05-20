@@ -13,6 +13,10 @@ This page details the R packages and functions that are primarily used at MHS.
 * [__xlsx__](http://cran.r-project.org/web/packages/xlsx/index.html): Old approach for reading/writing Excel files.
 * [__foreign__](http://cran.r-project.org/web/packages/foreign/foreign.pdf): Old approach for reading SPSS files.
 
+## Data Creation
+
+* [__wakefield__](https://github.com/trinker/wakefield): Simulate data with appropriate factor types.
+
 ## Data Manipulation
 
 * [__dplyr__](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html): Various data manipulation tasks ("split-apply-combine" approach).
