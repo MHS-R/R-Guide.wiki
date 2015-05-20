@@ -60,3 +60,4 @@ This page details the R packages and functions that are primarily used at MHS.
 * [__pander__](http://rapporter.github.io/pander/): Useful functions for converting various objects to Markdown.
 * [__broom__](http://cran.r-project.org/web/packages/broom/vignettes/broom.html): Tidy data analysis output into data frame object.
 * [__formattable__](https://github.com/renkun-ken/formattable): Add HTML formatting to a table object.
+* [__editr__](https://github.com/swarm-lab/editR): Live preview editing for Markdown-based documents.
