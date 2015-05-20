@@ -12,5 +12,6 @@
   * [Stylistic Conventions](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#stylistic-conventions)
   * [General Guidelines](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#general-guidelines)
   * [Working with Functions](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#working-with-functions)
+* [Learning R](https://github.com/MHS-R/R-Guide/wiki/Learning-R)
 * [Recommended Packages](https://github.com/MHS-R/R-Guide/wiki/Recommended-Packages)
 * [Package Development](https://github.com/MHS-R/R-Guide/wiki/Package-Development)
