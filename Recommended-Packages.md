@@ -2,6 +2,7 @@ This page details the R packages and functions that are primarily used at MHS. N
 
 ## Fundamentals
 
+* [__mmisc__](https://github.com/mattsigal/mmisc): Matt's Miscellanious Functions for MHS. This package contains functions written specifically for analyses commonly done at MHS.
 * [__lobstr__](https://github.com/hadley/lobstr): Better 'str()'.
 * [__devtools__](https://github.com/hadley/devtools): Necessary for package creation, and installing packages from GitHub.
 * [__magrittr__](http://cran.r-project.org/web/packages/magrittr/vignettes/magrittr.html): To improve code readability, think about incorporating pipes (`%>%`).
@@ -13,6 +14,8 @@ This page details the R packages and functions that are primarily used at MHS. N
 * [__readxl__](https://github.com/hadley/readxl#readxl): Alternate package for reading Excel files.
 * [__xlsx__](http://cran.r-project.org/web/packages/xlsx/index.html): Old approach for reading/writing Excel files.
 * [__foreign__](http://cran.r-project.org/web/packages/foreign/foreign.pdf): Old approach for reading SPSS files.
+
+> For a comparison of packages that deal with Excel data, see [this post](http://www.mango-solutions.com/wp/2015/05/r-the-excel-connection/).
 
 ## Data Creation
 
