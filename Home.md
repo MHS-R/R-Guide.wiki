@@ -5,3 +5,4 @@ The goal of this repository is to provide a resource for MHS for utilizing R in 
 * [Matthew Sigal](https://github.com/mattsigal)
 * [Vivian Chan](https://github.com/vwsc)
 * [Manolo Romero Escobar](https://github.com/emromesco)
+* [Victoria Ng](https://github.com/vkyn214)
