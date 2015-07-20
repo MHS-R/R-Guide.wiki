@@ -1,4 +1,6 @@
-This page details the R packages and functions that are primarily used at MHS. Note: Another source of recommended packages can be found at [ComputerWorld](http://www.computerworld.com/article/2921176/business-intelligence/great-r-packages-for-data-import-wrangling-visualization.html).
+This page details the R packages and functions that are primarily used at MHS. 
+
+> Note1: Another source of recommended packages can be found at [ComputerWorld](http://www.computerworld.com/article/2921176/business-intelligence/great-r-packages-for-data-import-wrangling-visualization.html).
 
 ## Fundamentals
 
@@ -66,3 +68,11 @@ This page details the R packages and functions that are primarily used at MHS. N
 * [__broom__](http://cran.r-project.org/web/packages/broom/vignettes/broom.html): Tidy data analysis output into data frame object.
 * [__formattable__](https://github.com/renkun-ken/formattable): Add HTML formatting to a table object.
 * [__editr__](https://github.com/swarm-lab/editR): Live preview editing for Markdown-based documents.
+
+## Exploring CRAN
+
+While the above packages serve as a good starting point, the list is far from comprehensive. Here are a few links that aid in finding packages that may be useful:
+
+* [__METACRAN__](http://www.r-pkg.org/): See trending, new, and popular packages on CRAN.
+* [__CRAN Task View__](https://cran.r-project.org/web/views/): Popular packages, sorted by topic.
+  * [__Psychometrics Task View__](https://cran.r-project.org/web/views/Psychometrics.html): Psychometrics Task View.
