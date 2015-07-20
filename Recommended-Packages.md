@@ -1,6 +1,6 @@
 This page details the R packages and functions that are primarily used at MHS. 
 
-> Note1: Another source of recommended packages can be found at [ComputerWorld](http://www.computerworld.com/article/2921176/business-intelligence/great-r-packages-for-data-import-wrangling-visualization.html).
+> Note: Another source of recommended packages can be found at [ComputerWorld](http://www.computerworld.com/article/2921176/business-intelligence/great-r-packages-for-data-import-wrangling-visualization.html).
 
 ## Fundamentals
 
