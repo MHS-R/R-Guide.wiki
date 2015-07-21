@@ -12,7 +12,7 @@ This page details the R packages and functions that are primarily used at MHS.
 ## Data Import
 
 * [__readr__](https://github.com/hadley/readr#readr): Read/write text data (*.csv, *.tsv, et cetera).
-* [__haven__](https://github.com/hadley/haven#haven): Read/write SPSS, STATA, and Excel files.
+* [__haven__](https://github.com/hadley/haven#haven): Read/write SPSS, STATA, and SAS files.
 * [__readxl__](https://github.com/hadley/readxl#readxl): Alternate package for reading Excel files.
 * [__xlsx__](http://cran.r-project.org/web/packages/xlsx/index.html): Old approach for reading/writing Excel files.
 * [__foreign__](http://cran.r-project.org/web/packages/foreign/foreign.pdf): Old approach for reading SPSS files.
