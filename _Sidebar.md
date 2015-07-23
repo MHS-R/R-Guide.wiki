@@ -5,6 +5,8 @@
 * [RStudio Guidelines](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines)
   * [Installation](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#installation-options-and-notes)
   * [Configuration](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#rstudio-configuration)
+  * [+ LaTeX](https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#rstudio--latex)
+  * [+ Git]((https://github.com/MHS-R/R-Guide/wiki/RStudio-Guidelines#rstudio--git)
 * [R Style Guide](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide)
   * [Set-Up](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#set-up)
   * [File Structure](https://github.com/MHS-R/R-Guide/wiki/R-Style-Guide#file-structure)
