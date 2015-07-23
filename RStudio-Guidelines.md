@@ -61,6 +61,10 @@ __Git/SVN Tab__. This tab enables version control functionality via Git or SVN. 
 
 __Publishing Tab__. This is for publishing reports to www.shinyapps.io, and not necessary for our work at MHS.
 
-## Other Recommendations
+## RStudio + LaTeX
 
 If you want to have the option to export to PDF, you will need to install LaTeX ([MiKTeX](http://miktex.org/download), on Windows).  This does require administrator rights.
+
+## RStudio + Git
+
+If you are interested in configuring a version control system to work in conjunction with RStudio, Git is highly recommended.  See [this link](http://www.datasurg.net/2015/07/13/rstudio-and-github/) for details on setting this up.
